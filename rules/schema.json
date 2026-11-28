@@ -1,0 +1,97 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Thesis Rule Pack",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "rule_pack",
+    "format",
+    "structure"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "rule_pack": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "version",
+        "verification_status"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "version": {
+          "type": "string"
+        },
+        "verification_status": {
+          "type": "string"
+        },
+        "effective_from": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "effective_to": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "last_verified_at": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "title": {
+                "type": "string"
+              },
+              "url": {
+                "type": "string"
+              },
+              "effective_from": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "format": {
+      "type": "object",
+      "properties": {
+        "page": {
+          "type": "object"
+        },
+        "styles": {
+          "type": "object"
+        }
+      }
+    },
+    "structure": {
+      "type": "object"
+    },
+    "references": {
+      "type": "object"
+    },
+    "notes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "catalog_version": "2026-11-17",
+  "note": "此目录仅是规则采集候选清单，不代表已经内置学校规则或完成官方核验。",
+  "items": [
+    {
+      "school": "清华大学",
+      "degree_levels": [
+        "本科",
+        "硕士",
+        "博士"
+      ],
+      "source_url": "https://lib.tsinghua.edu.cn/info/1147/3359.htm",
+      "status": "source-candidate-only"
+    },
+    {
+      "school": "复旦大学",
+      "degree_levels": [
+        "硕士",
+        "博士"
+      ],
+      "source_url": "https://gs.fudan.edu.cn/_s74/6b/9f/c2806a27551/page.psp",
+      "status": "source-candidate-only"
+    },
+    {
+      "school": "上海交通大学",
+      "degree_levels": [
+        "本科",
+        "硕士",
+        "博士"
+      ],
+      "source_url": "https://www.gs.sjtu.edu.cn/post/detail/Z3M2MjU",
+      "status": "source-candidate-only"
+    },
+    {
+      "school": "中国科学技术大学",
+      "degree_levels": [
+        "本科",
+        "硕士",
+        "博士"
+      ],
+      "source_url": "https://mba.ustc.edu.cn/2026/0622/c20772a745074/page.htm",
+      "status": "source-candidate-only"
+    },
+    {
+      "school": "北京理工大学",
+      "degree_levels": [
+        "硕士",
+        "博士"
+      ],
+      "source_url": "https://grd.bit.edu.cn/xwgz/xwgz2/wjxz_xwgz/b117825.htm",
+      "status": "source-candidate-only"
+    },
+    {
+      "school": "深圳大学",
+      "degree_levels": [
+        "本科"
+      ],
+      "source_url": "https://jwb.szu.edu.cn/info/1358/2010.htm",
+      "status": "source-candidate-only"
+    },
+    {
+      "school": "江苏大学",
+      "degree_levels": [
+        "本科"
+      ],
+      "source_url": "https://jwc.ujs.edu.cn/info/1241/29371.htm",
+      "status": "source-candidate-only"
+    },
+    {
+      "school": "贵州大学",
+      "degree_levels": [
+        "硕士",
+        "博士"
+      ],
+      "source_url": "https://gs.gzu.edu.cn/2026/0309/c11824a265403/page.htm",
+      "status": "source-candidate-only"
+    },
+    {
+      "school": "华侨大学",
+      "degree_levels": [
+        "硕士",
+        "博士"
+      ],
+      "source_url": "https://grs.hqu.edu.cn/info/1078/22251.htm",
+      "status": "source-candidate-only"
+    },
+    {
+      "school": "北京化工大学",
+      "degree_levels": [
+        "硕士",
+        "博士"
+      ],
+      "source_url": "https://graduate.buct.edu.cn/2026/0911/c1401a222697/page.htm",
+      "status": "source-candidate-only"
+    },
+    {
+      "school": "北京体育大学",
+      "degree_levels": [
+        "硕士",
+        "博士"
+      ],
+      "source_url": "https://grs.bsu.edu.cn/cyxz/11439.htm",
+      "status": "source-candidate-only"
+    },
+    {
+      "school": "武汉大学",
+      "degree_levels": [
+        "本科",
+        "硕士",
+        "博士"
+      ],
+      "source_url": "https://github.com/whutug/whu-thesis",
+      "status": "community-template-needs-official-cross-check"
+    },
+    {
+      "school": "浙江大学",
+      "degree_levels": [
+        "本科",
+        "硕士",
+        "博士"
+      ],
+      "source_url": "https://github.com/TheNetAdmin/zjuthesis",
+      "status": "community-template-needs-official-cross-check"
+    },
+    {
+      "school": "哈尔滨工业大学",
+      "degree_levels": [
+        "本科",
+        "硕士",
+        "博士"
+      ],
+      "source_url": "https://github.com/hithesis/hithesis",
+      "status": "community-template-needs-official-cross-check"
+    },
+    {
+      "school": "南京大学",
+      "degree_levels": [
+        "本科",
+        "硕士",
+        "博士"
+      ],
+      "source_url": "https://github.com/nju-lug/NJUThesis",
+      "status": "community-template-needs-official-cross-check"
+    },
+    {
+      "school": "中山大学",
+      "degree_levels": [
+        "本科"
+      ],
+      "source_url": "https://github.com/SYSU-SCC/sysu-thesis",
+      "status": "community-template-needs-official-cross-check"
+    }
+  ]
+}

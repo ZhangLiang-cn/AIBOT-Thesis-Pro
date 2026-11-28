@@ -1,0 +1,50 @@
+{
+  "product": "论文助手专业版",
+  "platform": "WorkBuddy 专家插件",
+  "version": "1.0.2",
+  "build_date": "2026-11-18",
+  "checks": {
+    "exact_product_display_name": "PASS",
+    "neutral_internal_plugin_and_agent_ids": "PASS",
+    "official_expert_structure": "PASS",
+    "plugin_json_parse": "PASS",
+    "expert_type_agent": true,
+    "agent_file_matches_agentName": true,
+    "skill_count": 5,
+    "skill_paths_and_frontmatter": "PASS",
+    "chinese_description_chars": 47,
+    "tags_count": 3,
+    "quick_prompts_count": 3,
+    "default_prompt_matches_first_quick_prompt": true,
+    "avatar_512_png_under_500kb": true,
+    "icon_512_png_under_100kb": true,
+    "utf8_no_bom_lf": "PASS",
+    "python_compile": "PASS",
+    "bash_syntax": "PASS",
+    "doctor": "PASS",
+    "rules_validate_national_and_custom": "PASS",
+    "docx_inspect": "PASS",
+    "template_extract_and_validate": "PASS",
+    "format_dry_run": "PASS",
+    "format_apply": "PASS",
+    "text_fingerprint_integrity": "PASS",
+    "reference_metadata_audit": "PASS",
+    "numeric_citation_audit": "PASS",
+    "libreoffice_pdf_export": "PASS",
+    "blind_review_redaction": "PASS_WITH_MANUAL_REVIEW",
+    "workbuddy_client_import": "NOT_RUN_IN_THIS_ENVIRONMENT",
+    "setup_requires_explicit_consent": "PASS"
+  },
+  "runtime_test_environment": {
+    "python": "3.13.5",
+    "python_docx": "1.2.0",
+    "pymupdf": "1.26.7",
+    "libreoffice": "available"
+  },
+  "notes": [
+    "v1.0.2 仅替换头像和图标，并更新插件版本；保持内部资产 name thesis-assistant 不变。",
+    "头像为 512 x 512 PNG 且大小低于 500 KiB；图标为 512 x 512 PNG 且大小低于 100 KiB。",
+    "本地测试和 ZIP 完整性检查不等于 WorkBuddy 实际市场加密、导入与审核通过。"
+  ],
+  "file_count": 39
+}

@@ -1,0 +1,60 @@
+{
+  "schema_version": "1.0",
+  "rule_pack": {
+    "id": "cn-degree-thesis-national-baseline-2025",
+    "name": "中国学位论文国家标准参考基线（2025）",
+    "version": "2025.1",
+    "verification_status": "reference-only",
+    "source_type": "national-standard-reference",
+    "effective_from": "2026-02-01",
+    "last_verified_at": "2026-11-17",
+    "scope": {
+      "country": "CN",
+      "paper_type": "degree_thesis",
+      "degree_level": [
+        "undergraduate",
+        "master",
+        "doctoral"
+      ]
+    },
+    "source": [
+      {
+        "title": "GB/T 7713.1—2025 信息与文献 编写规则 第1部分：学位论文",
+        "url": "https://yjsy.hunau.edu.cn/xwgz/xgxz_1462/202603/P020260325595645822472.pdf",
+        "effective_from": "2026-02-01"
+      },
+      {
+        "title": "GB/T 7714—2025 信息与文献 参考文献著录规则",
+        "url": "https://www.zotero.org/styles?q=GB%2FT+7714",
+        "effective_from": "2026-07-01",
+        "note": "该 URL 为样式检索入口，不替代国家标准正式文本。"
+      }
+    ]
+  },
+  "format": {},
+  "structure": {
+    "required_sections": [],
+    "abstract_length_chars": {
+      "min": 300,
+      "max": 1000,
+      "severity": "warning",
+      "note": "仅作参考基线；学校/学科/专业规则可能另有要求。"
+    },
+    "keyword_count": {
+      "min": 3,
+      "max": 8,
+      "severity": "warning",
+      "note": "仅作参考基线；以学校当期规范为准。"
+    }
+  },
+  "references": {
+    "style": "GB/T 7714—2025",
+    "citation_mode": "school-defined",
+    "note": "必须核实学校是否已切换到2025版；不可自动覆盖学校过渡规定。"
+  },
+  "notes": [
+    "本规则包是有限范围的国家标准参考基线，不是 GB/T 标准全文，也不是任何高校官方模板。",
+    "不包含统一字体、字号、行距、页边距等全国通用值；此类规则必须来自学校/学院正式文件。",
+    "本规则包不应单独作为最终格式合规结论。"
+  ]
+}

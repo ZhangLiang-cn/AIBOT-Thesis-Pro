@@ -1,0 +1,68 @@
+{
+  "name": "thesis-assistant",
+  "version": "1.0.2",
+  "description": "AI-assisted academic thesis research, reference auditing, DOCX formatting and university guideline validation.",
+  "author": {
+    "name": "AIBOT研发与探索",
+    "email": "contact@aibotcn.com"
+  },
+  "agents": [
+    "./agents/thesis-assistant.md"
+  ],
+  "expertType": "agent",
+  "agentName": "thesis-assistant",
+  "displayName": {
+    "zh": "学术研究与论文规范排版专家",
+    "en": "Academic Research & Thesis Formatting Specialist"
+  },
+  "profession": {
+    "zh": "论文助手专业版",
+    "en": "Professional Thesis Assistant"
+  },
+  "displayDescription": {
+    "en": "For undergraduate, master and doctoral theses: research planning, reference auditing, academic writing support, Word formatting and compliance checks.",
+    "zh": "面向高校本科、硕博论文，提供研究规划、文献核验、学术写作辅助、Word规范排版与格式检测交付。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "15-Education",
+  "defaultInitPrompt": {
+    "zh": "我想处理一篇学术论文，请先识别学校规范并制定处理方案。",
+    "en": "Help me process an academic thesis. First identify the applicable university guidelines and propose a workflow."
+  },
+  "plugin": "thesis-assistant",
+  "tags": [
+    {
+      "en": "Academic Research",
+      "zh": "学术研究"
+    },
+    {
+      "en": "University Formatting",
+      "zh": "高校格式"
+    },
+    {
+      "en": "References & Citations",
+      "zh": "文献与引用"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "Help me process an academic thesis. First identify the applicable university guidelines and propose a workflow.",
+      "zh": "我想处理一篇学术论文，请先识别学校规范并制定处理方案。"
+    },
+    {
+      "en": "Format my DOCX thesis according to my university template and generate an audit report.",
+      "zh": "按照我提供的学校论文模板排版这份 Word，并生成格式检测报告。"
+    },
+    {
+      "en": "Audit my references, DOI metadata and in-text citations without inventing sources.",
+      "zh": "核验我的参考文献、DOI 和文内引用，不要编造任何文献。"
+    }
+  ],
+  "skills": [
+    "./skills/thesis-project-planning",
+    "./skills/thesis-academic-writing",
+    "./skills/thesis-reference-management",
+    "./skills/thesis-docx-formatting",
+    "./skills/thesis-guideline-engine"
+  ]
+}

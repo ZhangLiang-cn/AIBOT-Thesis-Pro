@@ -1,0 +1,19 @@
+{
+  "project_name": "",
+  "school": "",
+  "college": "",
+  "discipline": "",
+  "degree_level": "undergraduate|master|doctoral",
+  "degree_type": "academic|professional|unknown",
+  "paper_type": "degree_thesis|graduation_design|course_paper|proposal|journal_article",
+  "academic_year": "",
+  "graduation_batch": "",
+  "language": "zh-CN",
+  "stage": "proposal|draft|blind_review|defense|final",
+  "guideline_rule_pack_id": "",
+  "guideline_version": "",
+  "source_documents": [],
+  "research_question": "",
+  "methodology": [],
+  "notes": ""
+}
